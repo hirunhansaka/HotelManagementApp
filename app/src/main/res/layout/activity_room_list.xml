@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingTop="?attr/actionBarSize"
+    android:background="#0A1E3C">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#80000000">
+
+        <!-- Filter By Type -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Filter By Type:"
+                android:textSize="16sp"
+                android:textColor="#FFD700"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerRoomTypeFilter"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/spinner_background"
+                android:popupBackground="#E0E4EB"
+                android:spinnerMode="dropdown"
+                android:dropDownSelector="#FFD700"
+                android:popupTheme="@android:style/ThemeOverlay.Material.Dark" />
+        </LinearLayout>
+
+        <!-- Max Price Filter -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Max Price: Rs"
+                android:textSize="16sp"
+                android:textColor="#FFD700"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editTextMaxPrice"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Enter max price"
+                android:inputType="numberDecimal"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/edit_text_background"
+                android:textColor="#0B0909"
+                android:textColorHint="#B3FFFFFF" />
+
+            <Button
+                android:id="@+id/buttonApplyFilters"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Apply"
+                style="@style/ActionButton"
+                android:backgroundTint="#FFD700"
+                android:textColor="#0A1E3C"
+                android:layout_marginStart="16dp" />
+        </LinearLayout>
+
+        <!-- Sort By -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sort By:"
+                android:textSize="16sp"
+                android:textColor="#FFD700"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerSortBy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/spinner_background"
+                android:popupBackground="#EFF5F6"
+                android:spinnerMode="dropdown"
+                android:dropDownSelector="#FFD700"
+                android:popupTheme="@android:style/ThemeOverlay.Material.Dark" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewRooms"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#40000000"
+            android:padding="8dp" />
+    </LinearLayout>
+</LinearLayout>

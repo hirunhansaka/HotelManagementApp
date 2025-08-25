@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorAccent">#FFC107</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="hint_text">#A9A9A9</color>
+    <color name="accent_color">#007AFF</color>
+
+    <color name="lightGray">#F0F0F0</color>
+    <color name="headingTextColor">#333333</color>
+    <color name="offerBackgroundColor">#FFF3E0</color> <color name="attractionBackgroundColor">#E0F7FA</color>
+    <color name="primary">#00796B</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="primary_light">#B2DFDB</color>
+    <color name="text_icons">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_card">#FFFFFF</color>
+
+</resources>
